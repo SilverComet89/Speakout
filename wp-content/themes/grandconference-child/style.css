@@ -37,7 +37,7 @@ select {
   align-items: center;
 }
 .speaker-menu-container > ul,
-.search-form, .phone-us {
+.search-form, .phone-us, .email-us {
   float: left;
 }
 .lower_text {

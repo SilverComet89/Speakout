@@ -55,6 +55,7 @@ elseif(is_home())
 		    { */
 					/*<span id="top_contact_number"><a href="tel:<?php echo esc_attr($tg_menu_contact_number); ?>"><i class="fa fa-phone"></i><?php echo esc_html($tg_menu_contact_number); ?></a></span>*/
 					?>
+		    <!--<span id="top_contact_email" class="email-us"><a href="mailto:agent@speakout.test"><img src="<?= get_stylesheet_directory_uri() ?>/images/email.png"> agent@speakout.test</a></span>-->
 		    <span id="top_contact_number" class="phone-us"><a href="tel:020 8914 8966"><img src="<?= get_stylesheet_directory_uri() ?>/images/w-phone-ring.png"> 020 8914 8966</a></span>
 		<?php
 		    //} 
